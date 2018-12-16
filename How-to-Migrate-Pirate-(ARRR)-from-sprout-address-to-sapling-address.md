@@ -36,8 +36,8 @@ And here we can finally get the funds into a sapling address!
 ```
 ./komodo-cli -ac_name=PIRATE z_sendmany "taddr" "[{"address":"saplingaddr","amount":500}]"
 ```
-
-The above is the core of what zmigrate is doing. If you can type some commands in to the console:
+## `zmigrate` dAPP
+The above is the core of what `zmigrate` is doing automatically. You can type only one line code to do the same with `zmigrate` dApp. Make sure Pirate wallet daemon is running before using the following commands.
 ```
 cd ~/komodo/src
 ./cc/dapps/makedapps
