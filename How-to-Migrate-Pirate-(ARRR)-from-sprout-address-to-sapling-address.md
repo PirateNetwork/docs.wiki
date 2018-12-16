@@ -6,7 +6,7 @@ First you need a new sprout (`zc`) address to send all the existing sprout funds
 ```
 ./komodo-cli -ac_name=PIRATE z_getnewaddress sprout
 ```
-This will printout a new sprout address starting with `**zc**`.
+This will printout a new sprout address starting with **`zc`**.
 
 ### Send funds to your new `sprout` address with small uniformed amount
 Add `0.0002` for every 500 or 5000 chunks. This will be used as fee for 2 transactions.
@@ -24,7 +24,7 @@ You now need to generate a onetime use taddr for the migration
 ```
 ./komodo-cli -ac_name=PIRATE getnewaddress
 ```
-This will printout a taddr starting with `**R**`.
+This will printout a taddr starting with **`R`**.
 
 ### Send funds from new sprout address to t address
 Send all newsprout funds other than `0.0001`, so if it has `500.0002` send `500.0001`
