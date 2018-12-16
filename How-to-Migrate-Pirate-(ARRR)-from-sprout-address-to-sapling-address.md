@@ -18,6 +18,7 @@ Ok, so now all your sprout funds are in the new sprout address. You can get your
 ```
 ./komodo-cli -ac_name=PIRATE z_getbalance newsproutzaddr
 ```
+## Step 2: Migrate
 ### Generate a new onetime use t address
 You now need to generate a onetime use taddr for the migration
 ```
