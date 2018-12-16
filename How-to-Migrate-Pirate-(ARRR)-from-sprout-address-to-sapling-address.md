@@ -11,7 +11,7 @@ This will printout a new sprout address starting with `**zc**`.
 ### Send funds to your new `sprout` address with small uniformed amount
 Add `0.0002` for every 500 or 5000 chunks. This will be used as fee for 2 transactions.
 ```
-./komodo-cli -ac_name=PIRATE z_sendmany "currentsproutzaddr" "[{"address":"newsproutzaddr","amount":500.0002}]"
+./komodo-cli -ac_name=PIRATE z_sendmany currentsproutzaddr "[{\"address\": \"newsproutzaddr\",\"amount\": 500.0002}]"
 ```
 ### Check balance of new sprout address after confirmation
 Ok, so now all your sprout funds are in the new sprout address. You can get your exact balance with:
@@ -29,12 +29,12 @@ This will printout a taddr starting with `**R**`.
 ### Send funds from new sprout address to t address
 Send all newsprout funds other than `0.0001`, so if it has `500.0002` send `500.0001`
 ```
-./komodo-cli -ac_name=PIRATE z_sendmany "newsproutzaddr" "[{"address":"taddr","amount":500.0001}]"
+./komodo-cli -ac_name=PIRATE z_sendmany newsproutzaddr "[{\"address\": \"taddr\",\"amount\": 500.0001}]"
 ```
 ### Send funds to sapling address
 And here we can finally get the funds into a sapling address!
 ```
-./komodo-cli -ac_name=PIRATE z_sendmany "taddr" "[{"address":"saplingaddr","amount":500}]"
+./komodo-cli -ac_name=PIRATE z_sendmany taddr "[{\"address\": \"saplingaddr\",\"amount\": 500}]"
 ```
 ## `zmigrate` dAPP
 The above is the core of what `zmigrate` is doing automatically. You can type only one line code to do the same with `zmigrate` dApp. Make sure Pirate wallet daemon is running before using the following commands.
