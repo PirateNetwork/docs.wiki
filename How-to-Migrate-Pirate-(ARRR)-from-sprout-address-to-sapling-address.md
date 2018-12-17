@@ -31,6 +31,12 @@ Send all newsprout funds other than `0.0001`, so if it has `500.0002` send `500.
 ```
 ./komodo-cli -ac_name=PIRATE z_sendmany newsproutzaddr "[{\"address\": \"taddr\",\"amount\": 500.0001}]"
 ```
+### Generate a new sapling address
+You now need to generate a sapling address to send the funds as final destination.
+```
+./komodo-cli -ac_name=PIRATE z_getnewaddress
+```
+This will printout a taddr starting with **`zs`**.
 ### Send funds to sapling address
 And here we can finally get the funds into a sapling address!
 ```
