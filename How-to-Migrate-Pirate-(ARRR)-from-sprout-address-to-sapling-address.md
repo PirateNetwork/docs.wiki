@@ -36,7 +36,7 @@ You now need to generate a sapling address to send the funds as final destinatio
 ```
 ./komodo-cli -ac_name=PIRATE z_getnewaddress
 ```
-This will printout a taddr starting with **`zs`**.
+This will printout a saplingaddr starting with **`zs`**.
 ### Send funds to sapling address
 And here we can finally get the funds into a sapling address!
 ```
