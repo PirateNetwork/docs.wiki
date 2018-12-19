@@ -106,5 +106,4 @@ Output will be like below:
   "opid": "opid-b51cc28b-05d8-44f1-80e3-0c9ab0e13fc4"
 }
 ```
-
-Check this 
+That was the last step. Hope all your funds are migrated now.
