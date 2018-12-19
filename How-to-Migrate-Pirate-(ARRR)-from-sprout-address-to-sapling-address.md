@@ -2,6 +2,13 @@ There is no need to wait for `zmigrate` if you are up to doing a few manual tran
 
 ## Step 1: Fund preparation
 First you need a new sprout (`zc`) address to send all the existing sprout funds to. So make a new sprout address and `z_exportkey` to get its privkey. Now, send all funds other than `0.0001` to the new sprout address. This will likely take a long long time if you have many z_utxo. It might even get an error if it takes too long, in that case just send partial amounts, like `500.0002`
+
+_**Important: Each time you send a private transaction, please wait for it to confirm before issuing the next one. If your transaction is unconfirmed state, you will not see actual balance and next operation may not work. To find a details of displayed `opid` use the following command. The `opid` will show you the details of that specific z transaction along with `txid` which you can search on [Pirate explorer](https://explorer.pirate.black/).**_
+```
+./pirate z_getoperationstatus [\"opid-84a07937-1a46-41fb-9cf3-80c7d422d373\"]
+```
+Replace the `opid` with the one displayed in your console after each `z_mergetoaddress` call.
+
 ### Generate a new sprout address
 ```
 ./komodo-cli -ac_name=PIRATE z_getnewaddress sprout
