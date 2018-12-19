@@ -7,7 +7,7 @@ _**Important: Each time you send a private transaction, please wait for it to co
 ```
 ./pirate z_getoperationstatus [\"opid-84a07937-1a46-41fb-9cf3-80c7d422d373\"]
 ```
-Replace the `opid` with the one displayed in your console after each `z_mergetoaddress` call.
+Replace the `opid` with the one displayed in your console after each `z_sendmany` call.
 
 ### Generate a new sprout address
 ```
