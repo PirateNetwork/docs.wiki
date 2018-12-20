@@ -23,6 +23,8 @@ Use the following commands to create necessary addresses and save them in a text
 ./pirate -ac_name=PIRATE z_getnewaddress
 # this command will generate sapling address starting with `zs`
 ```
+
+### Check Operation Status
 _**Important: Each time you send a private transaction, please wait for it to confirm before issuing the next one. If your transaction is unconfirmed state, you will not see actual balance and next operation may not work. To find a details of displayed `opid` use the following command. The `opid` will show you the details of that specific z transaction along with `txid` which you can search on [Pirate explorer](https://explorer.pirate.black/).**_
 
 ```
