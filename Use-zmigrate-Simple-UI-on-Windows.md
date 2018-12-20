@@ -1,4 +1,4 @@
-## Steps to zmigrate Pirate Coin in Windows:
+## Steps to zmigrate Pirate (ARRR) in Windows:
 
 1. Download and run latest Agama from [here](https://github.com/KomodoPlatform/Agama/releases/tag/multios-0.3.2a) (Select the installer if you want to install it or use the portable onelick version to start Agama immediately)
 2. Sync PIRATE fully
