@@ -11,6 +11,8 @@
 
 This will open a new command prompt and start displaying as the migration is happening. Keep it running until the zmigration process finishes. You can keep an eye on Agama and you should see transactions happening as the process continues. If you scroll down at Agama Send tab you will also see operation statuses.
 
+Once all your funds moved to zs (Sapling) address, you will be shown a message that process completed. You can hit Enter key on your keyboard or press CTRL+C button to exit.
+
 ### Important notes:
 - It can take few minutes to couple of hour depending on your system spec and amount of zutxos (znotes) you have.
 - At the end it will flood you command prompt window with messages. Ignore them for 10 minutes as the dApp waits for 10 minutes before finishing.
