@@ -1,12 +1,8 @@
 ### Extract the downloaded zip file from [here](https://github.com/PirateNetwork/komodo/releases/tag/beta-0.3.1), open a terminal console from the extracted directory to run the following commands. Currently, Linux & macOS (OSX) versions available and Windows version coming soon.
 
 ## Start Pirate in native mode
-For Linux and macOS (OSX) run the following script in a terminal from the extracted directory.
-**Important: If you don't have sapling zcash params, please run the included `./fetchparams` script first.**
-```
-./pirated &
-```
-Make sure you have fulley synced and 100% blockchain database downloaded. To verify that run `getinfo` call and check your `blocks` and `longestchain` matches and you have connections to other nodes.
+- Download and run latest Agama from [here](https://github.com/KomodoPlatform/Agama/releases/tag/multios-0.3.2a) (Select the installer if you want to install it or use the portable onelick version to start Agama immediately)
+- Make sure you have fully synced and 100% blockchain database downloaded. To verify that run `getinfo` call and check your `blocks` and `longestchain` matches and you have connections to other nodes.
 ```
 ./pirate getinfo
 ```
