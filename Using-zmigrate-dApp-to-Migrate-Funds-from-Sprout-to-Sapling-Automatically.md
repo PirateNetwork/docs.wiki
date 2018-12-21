@@ -36,7 +36,7 @@ Wait for the migrate process to finish, which can take few hours depending on th
 ### `zmigrate` best practices
 - Finish the process as soon as you can, don't leave it for later
 - Once you are done with migrating the funds, take a backup of the private key of your sapling address(s)
-- Stop the daemon
+- Stop the Pirate wallet daemon
 - [Backup the wallet.dat file](https://support.komodoplatform.com/en/support/solutions/articles/29000025198-how-to-backup-restore-komodo-or-assetchain-wallet-dat) first in a safe place then delete it from data dir
 - Start the wallet again
 - Import the sapling address(s)'s private key and start a fresh wallet
