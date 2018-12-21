@@ -4,6 +4,11 @@
 
 ### Extract the downloaded zip file from [here](https://github.com/PirateNetwork/komodo/releases/tag/beta-0.3.1), open a terminal console from the extracted directory to run the following commands on Linux and macOS. For Windows guide [click here](https://github.com/PirateNetwork/docs/wiki/Use-zmigrate-Simple-UI-on-Windows)
 
+## How the `zmigrate` dApp works?
+- Sends all funds from Sprout (`zc`) address to Sprout (`zc`) address first using `z_mergetoaddress` call (This will take most of the time as it is pure sprout transacton).
+- After all funds moved to a new sprout address, the dApp starts sending them to unique new `R` addresses with a batch of 5000.0001 until there are enough to create a batch. Then, starting batching them up to 500.0001 until there is enough left for a batch. Then, it does 50.0001s batch as needed and one final. (This step may take some time as well as it does sprout transaction.)
+- After all funds moved to new transparent addresses, it starts the final steps to move funds to Sapling (`zs`) addresses.
+
 ## Use `zmigrate` dAPP
 Make sure you are running Pirate native mode.
 Generate a new sapling address with the following command
