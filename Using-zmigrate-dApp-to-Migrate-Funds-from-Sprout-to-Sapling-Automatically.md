@@ -7,7 +7,7 @@
 
 ### Windows guide [click here](https://github.com/PirateNetwork/docs/wiki/Use-zmigrate-Simple-UI-on-Windows)
 ### Linux:
-Open a terminal window and type the following one by one and use your Sapling address.
+Open a terminal window and type the following one by one and use your Sapling address. Make sure Pirate wallet is running in Agama and fully synced.
 ```
 cd ~
 wget https://github.com/PirateNetwork/komodo/releases/download/beta-0.3.1/komodo-zmigrate-beta-linux.tar.xz
@@ -21,7 +21,7 @@ cd komodo-zmigrate-beta-linux
 # use your zs address there and wait for the process to finish. Scroll down in Agama Send tab to check operation statuses
 ```
 ### MacOS (OSX):
-Open a terminal window and type the following one by one and use your Sapling address.
+Open a terminal window and type the following one by one and use your Sapling address. Make sure Pirate wallet is running in Agama and fully synced.
 ```
 cd ~
 wget https://github.com/PirateNetwork/komodo/releases/download/beta-0.3.1/komodo-zmigrate-beta-osx.zip
