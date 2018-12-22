@@ -1,6 +1,7 @@
-## Start Pirate in native mode
+## Step 1: Start Pirate in native mode
 - Download and run latest Agama from [here](https://github.com/KomodoPlatform/Agama/releases/tag/multios-0.3.2a) (Select the installer if you want to install it or use the portable version to start Agama immediately)
 - Make sure you have fully synced and 100% blockchain database downloaded.
+- Do not close Agama until you finish with the migration
 
 ### Open a terminal window and type the following to download and extract for each OS.
 #### Linux:
