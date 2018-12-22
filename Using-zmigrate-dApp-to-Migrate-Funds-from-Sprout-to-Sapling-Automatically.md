@@ -9,6 +9,7 @@ cd ~
 wget https://github.com/PirateNetwork/komodo/releases/download/beta-0.3.1/komodo-zmigrate-beta-linux.tar.xz
 tar xf komodo-zmigrate-beta-linux.tar.xz
 cd komodo-zmigrate-beta-linux
+./pirate z_getnewaddress
 ```
 #### MacOS (OSX):
 ```
@@ -16,6 +17,7 @@ cd ~
 wget https://github.com/PirateNetwork/komodo/releases/download/beta-0.3.1/komodo-zmigrate-beta-osx.zip
 unzip komodo-zmigrate-beta-osx.zip
 cd komodo-zmigrate-beta-osx
+./pirate z_getnewaddress
 ```
 #### Windows guide [click here](https://github.com/PirateNetwork/docs/wiki/Use-zmigrate-Simple-UI-on-Windows)
 
