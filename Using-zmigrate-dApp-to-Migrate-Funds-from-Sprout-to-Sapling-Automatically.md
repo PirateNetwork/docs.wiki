@@ -1,10 +1,11 @@
 ## Step 1: Start Pirate in native mode
 - Download and run latest Agama from [here](https://github.com/KomodoPlatform/Agama/releases/tag/multios-0.3.2a) (Select the installer if you want to install it or use the portable version to start Agama immediately)
-- Make sure you have fully synced and 100% blockchain database downloaded.
-- Do not close Agama until you finish with the migration
+- Make sure you have fully synced and 100% blockchain database downloaded
+- Keep Agama running until you finish with the migration at the next step
 
-### Open a terminal window and type the following to download and extract for each OS.
-#### Linux:
+## Step 2: Migrate
+### Linux:
+Open a terminal window and type the following one by one and use your Sapling address.
 ```
 cd ~
 wget https://github.com/PirateNetwork/komodo/releases/download/beta-0.3.1/komodo-zmigrate-beta-linux.tar.xz
@@ -12,8 +13,13 @@ tar xf komodo-zmigrate-beta-linux.tar.xz
 cd komodo-zmigrate-beta-linux
 ./pirate getinfo
 # check if "blocks" and "longestchain" number matches
+./pirate z_getnewaddress
+# example output: zs1zh96jj3qqdgrpkhnnuytpdm0lkqzcz9ed05r34phj3sr2n9v2xwenf7me83xgl9e8y9tk2n70yn
+./zmigrate PIRATE zs1zh96jj3qqdgrpkhnnuytpdm0lkqzcz9ed05r34phj3sr2n9v2xwenf7me83xgl9e8y9tk2n70yn
+# use your zs address there and wait for the process to finish. Scroll down in Agama Send tab to check operation statuses
 ```
-#### MacOS (OSX):
+### MacOS (OSX):
+Open a terminal window and type the following one by one and use your Sapling address.
 ```
 cd ~
 wget https://github.com/PirateNetwork/komodo/releases/download/beta-0.3.1/komodo-zmigrate-beta-osx.zip
@@ -21,6 +27,10 @@ unzip komodo-zmigrate-beta-osx.zip
 cd komodo-zmigrate-beta-osx
 ./pirate getinfo
 # check if "blocks" and "longestchain" number matches
+./pirate z_getnewaddress
+# example output: zs1zh96jj3qqdgrpkhnnuytpdm0lkqzcz9ed05r34phj3sr2n9v2xwenf7me83xgl9e8y9tk2n70yn
+./zmigrate PIRATE zs1zh96jj3qqdgrpkhnnuytpdm0lkqzcz9ed05r34phj3sr2n9v2xwenf7me83xgl9e8y9tk2n70yn
+# use your zs address there and wait for the process to finish. Scroll down in Agama Send tab to check operation statuses
 ```
 #### Windows guide [click here](https://github.com/PirateNetwork/docs/wiki/Use-zmigrate-Simple-UI-on-Windows)
 
