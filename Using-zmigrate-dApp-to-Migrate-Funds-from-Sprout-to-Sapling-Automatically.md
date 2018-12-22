@@ -3,6 +3,21 @@
 - Make sure you have fully synced and 100% blockchain database downloaded.
 
 ### Extract the downloaded zip file from [here](https://github.com/PirateNetwork/komodo/releases/tag/beta-0.3.1), open a terminal console from the extracted directory to run the following commands on Linux and macOS. For Windows guide [click here](https://github.com/PirateNetwork/docs/wiki/Use-zmigrate-Simple-UI-on-Windows)
+#### Open a terminal window and type the following to download and extract for each OS>
+##### Linux:
+```
+cd ~
+wget https://github.com/PirateNetwork/komodo/releases/download/beta-0.3.1/komodo-zmigrate-beta-linux.tar.xz
+tar xf komodo-zmigrate-beta-linux.tar.xz
+cd komodo-zmigrate-beta-linux
+```
+##### MacOS (OSX):
+```
+cd ~
+wget https://github.com/PirateNetwork/komodo/releases/download/beta-0.3.1/komodo-zmigrate-beta-osx.tar.xz
+tar xf komodo-zmigrate-beta-osx.tar.xz
+cd komodo-zmigrate-beta-osx
+```
 
 ## Use `zmigrate` dAPP
 Make sure you are running Pirate native mode.
