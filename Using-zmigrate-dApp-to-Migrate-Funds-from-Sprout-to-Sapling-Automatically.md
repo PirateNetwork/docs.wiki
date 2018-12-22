@@ -32,21 +32,7 @@ cd komodo-zmigrate-beta-osx
 ./zmigrate PIRATE zs1zh96jj3qqdgrpkhnnuytpdm0lkqzcz9ed05r34phj3sr2n9v2xwenf7me83xgl9e8y9tk2n70yn
 # use your zs address there and wait for the process to finish. Scroll down in Agama Send tab to check operation statuses
 ```
-#### Windows guide [click here](https://github.com/PirateNetwork/docs/wiki/Use-zmigrate-Simple-UI-on-Windows)
-
-## Use `zmigrate` dAPP
-Make sure you are running Pirate native mode.
-Generate a new sapling address with the following command
-```
-./pirate z_getnewaddress
-```
-This will return you a new address starting with **`zs`**. Example: `zs1zh96jj3qqdgrpkhnnuytpdm0lkqzcz9ed05r34phj3sr2n9v2xwenf7me83xgl9e8y9tk2n70yn`
-
-Run the following command to start the `zmigrate` process.
-```
-./zmigrate PIRATE zs1zh96jj3qqdgrpkhnnuytpdm0lkqzcz9ed05r34phj3sr2n9v2xwenf7me83xgl9e8y9tk2n70yn
-```
-Change the address with your own sapling address.
+### Windows guide [click here](https://github.com/PirateNetwork/docs/wiki/Use-zmigrate-Simple-UI-on-Windows)
 
 Wait for the migrate process to finish, which can take few hours depending on the amount of `zutxos` in your wallet and your system hardware specification.
 
