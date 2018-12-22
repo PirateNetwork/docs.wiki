@@ -4,6 +4,8 @@
 - Keep Agama running until you finish with the migration at the next step
 
 ## Step 2: Migrate
+
+### Windows guide [click here](https://github.com/PirateNetwork/docs/wiki/Use-zmigrate-Simple-UI-on-Windows)
 ### Linux:
 Open a terminal window and type the following one by one and use your Sapling address.
 ```
@@ -32,7 +34,6 @@ cd komodo-zmigrate-beta-osx
 ./zmigrate PIRATE zs1zh96jj3qqdgrpkhnnuytpdm0lkqzcz9ed05r34phj3sr2n9v2xwenf7me83xgl9e8y9tk2n70yn
 # use your zs address there and wait for the process to finish. Scroll down in Agama Send tab to check operation statuses
 ```
-### Windows guide [click here](https://github.com/PirateNetwork/docs/wiki/Use-zmigrate-Simple-UI-on-Windows)
 
 Wait for the migrate process to finish, which can take few hours depending on the amount of `zutxos` in your wallet and your system hardware specification.
 
