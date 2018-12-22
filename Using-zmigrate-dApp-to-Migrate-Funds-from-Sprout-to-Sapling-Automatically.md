@@ -11,7 +11,7 @@ wget https://github.com/PirateNetwork/komodo/releases/download/beta-0.3.1/komodo
 tar xf komodo-zmigrate-beta-linux.tar.xz
 cd komodo-zmigrate-beta-linux
 ./pirate getinfo
-# check if `blocks` and `longestchain` number matches
+# check if "blocks" and "longestchain" number matches
 ```
 #### MacOS (OSX):
 ```
@@ -20,7 +20,7 @@ wget https://github.com/PirateNetwork/komodo/releases/download/beta-0.3.1/komodo
 unzip komodo-zmigrate-beta-osx.zip
 cd komodo-zmigrate-beta-osx
 ./pirate getinfo
-# check if `blocks` and `longestchain` number matches
+# check if "blocks" and "longestchain" number matches
 ```
 #### Windows guide [click here](https://github.com/PirateNetwork/docs/wiki/Use-zmigrate-Simple-UI-on-Windows)
 
