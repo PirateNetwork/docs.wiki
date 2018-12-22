@@ -59,7 +59,7 @@ Wait for the migrate process to finish, which can take few hours depending on th
 - Import the sapling address(s)'s private key and start a fresh wallet
 
 #### Export Sapling Addr Private Key
-Enter the command below with your sapling address to get the private key.
+Enter the command below with a terminal from the same dir as before with your sapling address to get the private key.
 ```
 ./pirate z_exportkey zs1zh96jj3qqdgrpkhnnuytpdm0lkqzcz9ed05r34phj3sr2n9v2xwenf7me83xgl9e8y9tk2n70yn
 ```
