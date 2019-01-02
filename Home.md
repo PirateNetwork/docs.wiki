@@ -7,6 +7,11 @@ Welcome to the Pirate wiki!
 - [Using `z_sendmeny` feature](https://github.com/PirateNetwork/docs/wiki/How-to-Migrate-Pirate-(ARRR)-from-sprout-address-to-sapling-address)
 ### Windows
 - [Steps to zmigrate Pirate (ARRR) in Windows](https://github.com/PirateNetwork/docs/wiki/Use-zmigrate-Simple-UI-on-Windows)
+
+## Other guides
+- [Check Pirate debug.log file](https://github.com/PirateNetwork/docs/blob/master/how-to-check-pirate-debug-log-file.md)
+- [Start a fresh wallet and import privkey](https://github.com/PirateNetwork/docs/blob/master/Start-a-fresh-wallet-and-import-privkey-WIF.md)
+
 ### Important Notes
 - 15th February 2019 is the deadline, you must migrate all your sprout funds to sapling (after the deadline sprout addresses and their operations will be disabled)
 - It can take few hours to complete (specially if you have tons of mined funds in small utxo sizes)
