@@ -34,6 +34,8 @@ cd komodo-zmigrate-beta-osx
 ./zmigrate PIRATE zs1zh96jj3qqdgrpkhnnuytpdm0lkqzcz9ed05r34phj3sr2n9v2xwenf7me83xgl9e8y9tk2n70yn
 # use your zs address there and wait for the process to finish. Scroll down in Agama Send tab to check operation statuses
 ```
+Wait for the migrate process to finish, which can take few hours depending on the amount of `zutxos` in your wallet and your system hardware specification.
+
 ### Example
 ```
 ./zmigrate PIRATE zs14vt4jpf67eyvsk2ezkhrtg6vj28dztwmxz9gcwk5hv7cw6sm2a7eck7afe7k0a55fh3dq2w867f
@@ -80,8 +82,6 @@ PIRATE zs14vt4jpf67eyvsk2ezkhrtg6vj28dztwmxz9gcwk5hv7cw6sm2a7eck7afe7k0a55fh3dq2
 about to purge all opid results!. ctrl-C to abort, <enter> to proceed
 ```
 **All done!** Press ENTER in your keyboard and check Agama for the balance to be reflected.
-
-Wait for the migrate process to finish, which can take few hours depending on the amount of `zutxos` in your wallet and your system hardware specification.
 
 ## How the `zmigrate` dApp works?
 - Sends all funds from Sprout (`zc`) address to Sprout (`zc`) address first using `z_mergetoaddress` call (This will take most of the time as it is pure sprout transacton).
