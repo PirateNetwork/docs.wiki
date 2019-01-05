@@ -37,6 +37,7 @@ cd komodo-zmigrate-beta-osx
 Wait for the migrate process to finish, which can take few hours depending on the amount of `zutxos` in your wallet and your system hardware specification.
 
 ### Example
+This example shows what zmigrate dApp done to complete a migration process.
 ```
 ./zmigrate PIRATE zs14vt4jpf67eyvsk2ezkhrtg6vj28dztwmxz9gcwk5hv7cw6sm2a7eck7afe7k0a55fh3dq2w867f
 ./komodo-cli -ac_name=PIRATE: PIRATE zs14vt4jpf67eyvsk2ezkhrtg6vj28dztwmxz9gcwk5hv7cw6sm2a7eck7afe7k0a55fh3dq2w867f
