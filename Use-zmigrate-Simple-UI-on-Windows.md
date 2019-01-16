@@ -4,7 +4,7 @@
 2. Sync PIRATE fully
 3. Create a new z address from received tab (it will start with `zs`)
 4. Click on the 3 dots in front of the address and select copy pub address
-5. Download the windows zip and extract in a directory from [here](https://github.com/PirateNetwork/komodo/releases/download/beta-0.3.1/komodo-zmigrate-beta-windows.zip)
+5. Download the windows zip and extract in a directory from [here](https://github.com/PirateNetwork/komodo/releases/download/0.3.3b/komodo-zmigrate-beta-windows.zip)
 6. Double click on `zmigrate_launcher.exe` (this will start the simple migration agent)
 7. Enter `PIRATE` in the Coin box and enter your sapling z address below
 8. Click start zmigrate button
