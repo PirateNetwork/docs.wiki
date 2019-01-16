@@ -2,7 +2,7 @@
 - Download and run latest Agama from [here](https://github.com/KomodoPlatform/Agama/releases/tag/multios-0.3.2a) (Select the installer if you want to install it or use the portable version to start Agama immediately)
 - Make sure you have fully synced and 100% blockchain database downloaded.
 
-### Extract the downloaded zip file from [here](https://github.com/PirateNetwork/komodo/releases/tag/beta-0.3.1), open a terminal console from the extracted directory to run the following commands on Linux and macOS. For Windows guide [click here](https://github.com/PirateNetwork/docs/wiki/Use-zmigrate-Simple-UI-on-Windows)
+### Extract the downloaded zip file from [here](https://github.com/PirateNetwork/komodo/releases/tag/0.3.3b), open a terminal console from the extracted directory to run the following commands on Linux and macOS. For Windows guide [click here](https://github.com/PirateNetwork/docs/wiki/Use-zmigrate-Simple-UI-on-Windows)
 
 ## Create necessary new addresses
 Use the following commands to create necessary addresses and save them in a text editor (notepad). We will need all 3 types of addresses; transparent, sprout and sapling. Sprout z addresses starts with `zc`, Sapling z addresses starts with `zs` and Transparent addresses starts with `R`.  
