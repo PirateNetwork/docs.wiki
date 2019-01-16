@@ -10,7 +10,7 @@
 Open a terminal window and type the following one by one and use your Sapling address. Make sure Pirate wallet is running in Agama and fully synced.
 ```
 cd ~
-wget https://github.com/PirateNetwork/komodo/releases/download/beta-0.3.1/komodo-zmigrate-beta-linux.tar.xz
+wget https://github.com/PirateNetwork/komodo/releases/download/0.3.3b/komodo-zmigrate-beta-linux.tar.xz
 tar xf komodo-zmigrate-beta-linux.tar.xz
 cd komodo-zmigrate-beta-linux
 ./pirate getinfo
@@ -24,7 +24,7 @@ cd komodo-zmigrate-beta-linux
 Open a terminal window and type the following one by one and use your Sapling address. Make sure Pirate wallet is running in Agama and fully synced.
 ```
 cd ~
-wget https://github.com/PirateNetwork/komodo/releases/download/beta-0.3.1/komodo-zmigrate-beta-osx.zip
+wget https://github.com/PirateNetwork/komodo/releases/download/0.3.3b/komodo-zmigrate-beta-osx.zip
 unzip komodo-zmigrate-beta-osx.zip
 cd komodo-zmigrate-beta-osx
 ./pirate getinfo
