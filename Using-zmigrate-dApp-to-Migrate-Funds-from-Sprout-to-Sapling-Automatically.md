@@ -22,18 +22,43 @@ cd komodo-zmigrate-beta-linux
 ```
 ### MacOS (OSX):
 Open a terminal window and type the following one by one and use your Sapling address. Make sure Pirate wallet is running in Agama and fully synced.
+#### Requirements
+1. Install `brew`. If you already have brew installed, proceed to the next step
+```
+/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
+2. Install `wget`
+```
+brew install wget
+```
+3. Download the `komodo-zmigrate-beta-osx.zip`
 ```
 cd ~
 wget https://github.com/PirateNetwork/komodo/releases/download/0.3.3b/komodo-zmigrate-beta-osx.zip
-unzip komodo-zmigrate-beta-osx.zip
-cd komodo-zmigrate-beta-osx
-./pirate getinfo
-# check if "blocks" and "longestchain" number matches
-./pirate z_getnewaddress
-# example output: zs1zh96jj3qqdgrpkhnnuytpdm0lkqzcz9ed05r34phj3sr2n9v2xwenf7me83xgl9e8y9tk2n70yn
-./zmigrate PIRATE zs1zh96jj3qqdgrpkhnnuytpdm0lkqzcz9ed05r34phj3sr2n9v2xwenf7me83xgl9e8y9tk2n70yn
-# use your zs address there and wait for the process to finish. Scroll down in Agama Send tab to check operation statuses
 ```
+4. Unzip the downloaded file
+```
+unzip komodo-zmigrate-beta-osx.zip
+```
+5. Navigate to the unzipped folder
+```
+cd komodo-zmigrate-beta-osx
+```
+6. Check your Agama is fully synced and if "blocks" and "longestchain" number matches using the following command
+```
+./pirate getinfo
+```
+7. Create a new Sapling z address
+```
+./pirate z_getnewaddress
+```
+Sapling z address looks like this `zs1zh96jj3qqdgrpkhnnuytpdm0lkqzcz9ed05r34phj3sr2n9v2xwenf7me83xgl9e8y9tk2n70yn`
+8. Start `zmigrate` dApp to start processing the migration
+```
+./zmigrate PIRATE zs1zh96jj3qqdgrpkhnnuytpdm0lkqzcz9ed05r34phj3sr2n9v2xwenf7me83xgl9e8y9tk2n70yn
+```
+Use your zs address above and wait for the process to finish. Scroll down in Agama Send tab to check operation statuses
+
 Wait for the migrate process to finish, which can take few hours depending on the amount of `zutxos` in your wallet and your system hardware specification.
 
 ### Example
