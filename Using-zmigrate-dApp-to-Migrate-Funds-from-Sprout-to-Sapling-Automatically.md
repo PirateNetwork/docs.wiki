@@ -22,7 +22,7 @@ cd komodo-zmigrate-beta-linux
 ```
 ### MacOS (OSX):
 Open a terminal window and type the following one by one and use your Sapling address. Make sure Pirate wallet is running in Agama and fully synced.
-#### Requirements
+
 1. Install `brew`. If you already have brew installed, proceed to the next step
 ```
 /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
