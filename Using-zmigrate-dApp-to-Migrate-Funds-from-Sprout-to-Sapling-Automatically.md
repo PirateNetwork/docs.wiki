@@ -1,3 +1,4 @@
+# Make Sure Your Computer's Firewall is Turned OFF
 ## Step 1: Start Pirate in native mode
 - Download and run latest Agama from [here](https://github.com/KomodoPlatform/Agama/releases/tag/multios-0.3.2a) (Select the installer if you want to install it or use the portable version to start Agama immediately)
 - Make sure you have fully synced and 100% blockchain database downloaded
