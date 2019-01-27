@@ -1,6 +1,6 @@
 # Make Sure Your Computer's Firewall is Turned OFF
 ## Start Pirate in native mode
-- Download and run latest Agama from [here](https://github.com/KomodoPlatform/Agama/releases/tag/multios-0.3.2a) (Select the installer if you want to install it or use the portable version to start Agama immediately)
+- Download and run latest Agama from [here](https://github.com/KomodoPlatform/Agama/releases/tag/multios-0.3.3a) (Select the installer if you want to install it or use the portable version to start Agama immediately)
 - Make sure you have fully synced and 100% blockchain database downloaded.
 
 ### Extract the downloaded zip file from [here](https://github.com/PirateNetwork/komodo/releases/tag/0.3.3b), open a terminal console from the extracted directory to run the following commands on Linux and macOS. For Windows guide [click here](https://github.com/PirateNetwork/docs/wiki/Use-zmigrate-Simple-UI-on-Windows)
