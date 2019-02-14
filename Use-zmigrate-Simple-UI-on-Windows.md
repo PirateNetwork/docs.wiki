@@ -21,7 +21,7 @@ Once all your funds moved to zs (Sapling) address, you will be shown a message t
 
 ### Important notes:
 - It can take few minutes to couple of hour depending on your system spec and amount of zutxos (znotes) you have.
-- At the end it will flood you command prompt window with messages. Ignore them for 10 minutes as the dApp waits for 10 minutes before finishing.
+- At the end it will flood your command prompt window with messages. Ignore them for 10 minutes as the dApp waits for 10 minutes before finishing.
 - Don't turn off your computer or interrupt the process
 
 **Many Thanks to Decker for providing us the dApp and simple launcher for Windows!**
